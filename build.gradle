@@ -42,8 +42,8 @@ dependencies {
 
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
-    implementation "maven.modrinth:litematica:${litematicaVersion}"
-    implementation "maven.modrinth:malilib:${malilibVersion}"
+    implementation "maven.modrinth:litematica:HY9kZb7x"
+    implementation "maven.modrinth:malilib:gWgYWYFw"
     implementation "net.fabricmc.fabric-api:fabric-api:${fabricApiVersion}"
     testImplementation "org.junit.jupiter:junit-jupiter:5.10.2"
     testRuntimeOnly "org.junit.platform:junit-platform-launcher"

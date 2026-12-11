@@ -25,10 +25,10 @@
   ],
   "depends": {
     "java": ">=25",
-    "fabricloader": ">=0.19.3",
+    "fabricloader": ">=0.20.1",
     "fabric-api": "*",
-    "litematica": ">=0.29.1 <0.30",
-    "malilib": ">=0.30.2 <0.31",
-    "minecraft": "~26.3"
+    "litematica": ">=0.30.0 <0.31",
+    "malilib": ">=0.31.0 <0.32",
+    "minecraft": "~26.4"
   }
 }

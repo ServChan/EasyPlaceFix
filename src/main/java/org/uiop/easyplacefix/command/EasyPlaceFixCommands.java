@@ -51,12 +51,12 @@ public final class EasyPlaceFixCommands {
                         .then(literal("loosen")
                                 .then(literal("add")
                                         .executes(context -> addLoosenItem(context.getSource(), heldItem(context.getSource())))
-                                        .then(argument("item", ItemArgument.item(registryAccess))
+                                        .then(argument("item", ItemArgument.item())
                                                 .executes(context -> addLoosenItem(context.getSource(),
                                                         ItemArgument.getItem(context, "item").item().value()))))
                                 .then(literal("remove")
                                         .executes(context -> removeLoosenItem(context.getSource(), heldItem(context.getSource())))
-                                        .then(argument("item", ItemArgument.item(registryAccess))
+                                        .then(argument("item", ItemArgument.item())
                                                 .executes(context -> removeLoosenItem(context.getSource(),
                                                         ItemArgument.getItem(context, "item").item().value()))))
                                 .then(literal("list").executes(context -> listLoosenItems(context.getSource())))
