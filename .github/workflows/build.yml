@@ -10,7 +10,7 @@ on:
 jobs:
   build:
     runs-on: windows-latest
-    name: Build for Minecraft 26.3
+    name: Build for Minecraft 26.4
 
     steps:
       - name: Checkout
@@ -32,7 +32,7 @@ jobs:
       - name: Upload mod jar
         uses: actions/upload-artifact@v4
         with:
-          name: EasyPlaceFix-mc26.3
+          name: EasyPlaceFix-mc26.4
           path: |
             build/libs/*.jar
             !build/libs/*-sources.jar
