@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.8
+
+### Minecraft 26.4
+
+- Ported to Minecraft 26.4; 26.3 is no longer supported. Requires Fabric Loader 0.20.1, Fabric API 0.169.3+26.4, Litematica 0.30.0 and MaLiLib 0.31.0.
+- Build uses Fabric Loom 1.20.2 and Gradle 9.9.4. Litematica is resolved by its Modrinth version id (`HY9kZb7x`), because the version number `0.30.0` also matches an old LiteLoader build on Modrinth.
+- Adapted to 26.4 API changes: `ItemArgument.item()` no longer takes a registry context, Fabric's `ScreenEvents.afterExtract` callback only receives the screen and the graphics extractor, and HUD elements implement `extractRenderState(GuiGraphicsExtractor)`.
+
 ## 0.6.7
 
 ### Minecraft 26.3

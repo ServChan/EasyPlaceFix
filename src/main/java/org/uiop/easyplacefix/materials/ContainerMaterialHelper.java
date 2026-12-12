@@ -86,7 +86,7 @@ public final class ContainerMaterialHelper {
                 return;
             }
             addRefillButton(containerScreen);
-            ScreenEvents.afterExtract(screen).register((current, graphics, mouseX, mouseY, delta) ->
+            ScreenEvents.afterExtract(screen).register((current, graphics) ->
                     renderHighlights(containerScreen, graphics));
             ScreenEvents.afterTick(screen).register(current -> {
                 if (--ticksUntilRefresh <= 0) {
