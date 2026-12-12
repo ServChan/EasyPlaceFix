@@ -2,10 +2,10 @@
 
 # EasyPlaceFix
 
-[![Minecraft Version](https://img.shields.io/badge/Minecraft-26.3-brightgreen?style=flat-square&logo=minecraft)](README.md)
+[![Minecraft Version](https://img.shields.io/badge/Minecraft-26.4-brightgreen?style=flat-square&logo=minecraft)](README.md)
 [![Platform](https://img.shields.io/badge/Platform-Fabric-blue?style=flat-square&logo=fabric)](README.md)
 [![Java Target](https://img.shields.io/badge/Java-25-orange?style=flat-square&logo=openjdk)](README.md)
-[![Mod Version](https://img.shields.io/badge/Version-0.6.7-purple?style=flat-square)](README.md)
+[![Mod Version](https://img.shields.io/badge/Version-0.6.8-purple?style=flat-square)](README.md)
 [![Requires](https://img.shields.io/badge/Requires-Litematica%20%2B%20MaLiLib-lightgrey?style=flat-square)](README.md)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
@@ -17,7 +17,7 @@ Client-side Fabric mod that makes Litematica Easy Place reliable in multiplayer 
 
 ### Что это
 
-`EasyPlaceFix` (mod id `easyplacefix`) — клиентский Fabric-мод для Minecraft 26.3, повышающий надёжность режима Litematica Easy Place на многопользовательских серверах: исправляет ориентацию блоков, синхронизирует задержки с игровым тикрейтом для обхода ложных срабатываний античитов, автоматически настраивает нотные блоки и выполняет многоэтапные взаимодействия со сложными блоками. Форк проекта [223225zzzkkk/easyplaceFix](https://github.com/223225zzzkkk/easyplaceFix).
+`EasyPlaceFix` (mod id `easyplacefix`) — клиентский Fabric-мод для Minecraft 26.4, повышающий надёжность режима Litematica Easy Place на многопользовательских серверах: исправляет ориентацию блоков, синхронизирует задержки с игровым тикрейтом для обхода ложных срабатываний античитов, автоматически настраивает нотные блоки и выполняет многоэтапные взаимодействия со сложными блоками. Форк проекта [223225zzzkkk/easyplaceFix](https://github.com/223225zzzkkk/easyplaceFix).
 
 ### Возможности
 
@@ -27,7 +27,7 @@ Client-side Fabric mod that makes Litematica Easy Place reliable in multiplayer 
 - взаимодействие с контейнерами: сундуки, бочки, шалкеры, печи, воронки, крафтеры открываются с блоком в руке без отключения Easy Place (`AllowInteraction`);
 - режим ослабленного совпадения (`loosenMode`): гибкая подстановка аналогичных материалов;
 - вкладка `Easy Fix` прямо в настройках Litematica с многострочными подсказками и локализацией на 5 языков (EN, RU, ES-ES, ES-MX, ZH-CN);
-- совместимость с MaLiLib `0.30.2` и Litematica `0.29.1`;
+- совместимость с MaLiLib `0.31.0` и Litematica `0.30.0`;
 - строго ограниченные очереди действий, автоочистка очередей и сброс угла обзора при выходе из мира;
 - опциональная **защита при раскопках** (`excavationGuard`, по умолчанию ВЫКЛ): пока включён режим Easy Place у Litematica, не даёт ломать блоки за пределами загруженной схемы и блоки, уже установленные точно так, как требует схема.
 - опциональная **автосмена инструмента** (`autoToolSwitch`, по умолчанию ВЫКЛ): пока включён режим Easy Place у Litematica, перед началом ломания блока подставляет в руку лучший подходящий инструмент из инвентаря — так же, как Easy Place уже подставляет нужный блок при установке.
@@ -61,17 +61,17 @@ Client-side Fabric mod that makes Litematica Easy Place reliable in multiplayer 
 
 ### Установка
 
-1. **Fabric Loader** `0.19.3+` и **Fabric API**.
+1. **Fabric Loader** `0.20.1+` и **Fabric API**.
 2. Установите **MaLiLib** и **Litematica** (см. таблицу совместимости версий ниже).
-3. Скопируйте `EasyPlaceFix-0.6.7.jar` из `build/libs/` в папку `mods/`.
+3. Скопируйте `EasyPlaceFix-0.6.8.jar` из `build/libs/` в папку `mods/`.
 
 **Совместимость:**
 
 | Minecraft | Litematica | MaLiLib | Fabric API |
 |---|---|---|---|
-| `26.3` | `0.29.1` | `0.30.2` | `0.161.0+26.3` |
+| `26.4` | `0.30.0` | `0.31.0` | `0.169.3+26.4` |
 
-**Требования:** Minecraft `26.3` · Java `25` · только клиент.
+**Требования:** Minecraft `26.4` · Java `25` · только клиент.
 
 ### Сборка
 
@@ -79,7 +79,7 @@ Client-side Fabric mod that makes Litematica Easy Place reliable in multiplayer 
 .\gradlew.bat clean build
 ```
 
-Готовый JAR: `build/libs/EasyPlaceFix-0.6.7.jar`.
+Готовый JAR: `build/libs/EasyPlaceFix-0.6.8.jar`.
 
 ---
 
@@ -87,7 +87,7 @@ Client-side Fabric mod that makes Litematica Easy Place reliable in multiplayer 
 
 ### What It Is
 
-`EasyPlaceFix` (mod id `easyplacefix`) is a client-side Fabric mod for Minecraft 26.3 that enhances Litematica Easy Place reliability on multiplayer servers by correcting block orientations, pacing placements to avoid anti-cheat kicks, auto-tuning note blocks, and bridging multi-click interactions. A fork of [223225zzzkkk/easyplaceFix](https://github.com/223225zzzkkk/easyplaceFix).
+`EasyPlaceFix` (mod id `easyplacefix`) is a client-side Fabric mod for Minecraft 26.4 that enhances Litematica Easy Place reliability on multiplayer servers by correcting block orientations, pacing placements to avoid anti-cheat kicks, auto-tuning note blocks, and bridging multi-click interactions. A fork of [223225zzzkkk/easyplaceFix](https://github.com/223225zzzkkk/easyplaceFix).
 
 ### Features
 
@@ -97,7 +97,7 @@ Client-side Fabric mod that makes Litematica Easy Place reliable in multiplayer 
 - seamless container interaction: chests, barrels, shulkers, furnaces, hoppers, and crafters open while holding blocks without disabling Easy Place (`AllowInteraction`);
 - `loosenMode`: relaxed building-block substitution with customizable lists;
 - a native `Easy Fix` tab inside the Litematica GUI with multi-line tooltips and 5-language localization (EN, RU, ES-ES, ES-MX, ZH-CN);
-- runtime compatibility with MaLiLib `0.30.2` and Litematica `0.29.1`;
+- runtime compatibility with MaLiLib `0.31.0` and Litematica `0.30.0`;
 - bounded action queues, automatic queue flush, and view reset on world transitions;
 - optional **Excavation guard** (`excavationGuard`, OFF by default): while Litematica's Easy Place mode is on, stops breaking blocks outside the loaded schematic and blocks already placed exactly as the schematic expects.
 - optional **Auto tool switch** (`autoToolSwitch`, OFF by default): while Litematica's Easy Place mode is on, swaps your held item for the best matching tool in your inventory right before a block starts breaking, the same way Easy Place already swaps your held item for the right block on placement.
@@ -131,15 +131,15 @@ The `loosenMode` list is stored in `config/loosenMode.json` as item ids (`minecr
 
 ### Installation
 
-1. **Fabric Loader** `0.19.3+` and **Fabric API**.
+1. **Fabric Loader** `0.20.1+` and **Fabric API**.
 2. Install **MaLiLib** and **Litematica** (see the version matrix below).
-3. Copy `EasyPlaceFix-0.6.7.jar` from `build/libs/` into `mods/`.
+3. Copy `EasyPlaceFix-0.6.8.jar` from `build/libs/` into `mods/`.
 
 | Minecraft | Litematica | MaLiLib | Fabric API |
 |---|---|---|---|
-| `26.3` | `0.29.1` | `0.30.2` | `0.161.0+26.3` |
+| `26.4` | `0.30.0` | `0.31.0` | `0.169.3+26.4` |
 
-**Requirements:** Minecraft `26.3` · Java `25` · client-only.
+**Requirements:** Minecraft `26.4` · Java `25` · client-only.
 
 ### Building
 
@@ -147,7 +147,7 @@ The `loosenMode` list is stored in `config/loosenMode.json` as item ids (`minecr
 .\gradlew.bat clean build
 ```
 
-Output JAR: `build/libs/EasyPlaceFix-0.6.7.jar`.
+Output JAR: `build/libs/EasyPlaceFix-0.6.8.jar`.
 
 ## Лицензия / License
 

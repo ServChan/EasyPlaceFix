@@ -1,6 +1,6 @@
 # EasyPlaceFix — User Guide
 
-Mod version: 0.6.7 · Minecraft 26.3 · Fabric · client-only · a Litematica add-on
+Mod version: 0.6.8 · Minecraft 26.4 · Fabric · client-only · a Litematica add-on
 
 [Русская версия](USER_GUIDE_RU.md)
 
@@ -43,18 +43,18 @@ If you want a complete Litematica replacement without MaLiLib, see [Litematica P
 
 | Mod | Version |
 |---|---|
-| Minecraft | 26.3 |
-| [Fabric Loader](https://fabricmc.net/use/installer/) | 0.19.3 or newer |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.161.0+26.3 |
-| [Litematica](https://modrinth.com/mod/litematica) | 0.29.1 (from 0.29.1 up to 0.30) |
-| [MaLiLib](https://modrinth.com/mod/malilib) | 0.30.2 (from 0.30.2 up to 0.31) |
+| Minecraft | 26.4 |
+| [Fabric Loader](https://fabricmc.net/use/installer/) | 0.20.1 or newer |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.169.3+26.4 |
+| [Litematica](https://modrinth.com/mod/litematica) | 0.30.0 (0.30.0 or newer, below 0.31) |
+| [MaLiLib](https://modrinth.com/mod/malilib) | 0.31.0 (0.31.0 or newer, below 0.32) |
 
 Java 25 is required.
 
 ## Installation
 
 1. Install Fabric Loader, Fabric API, MaLiLib and Litematica in those versions.
-2. Put `EasyPlaceFix-0.6.7.jar` into `mods` (see [Building](#building-from-source)).
+2. Put `EasyPlaceFix-0.6.8.jar` into `mods` (see [Building](#building-from-source)).
 3. Start the game.
 
 ## Getting started
@@ -215,6 +215,6 @@ cd EasyPlaceFix
 .\gradlew.bat build
 ```
 
-On Linux and macOS use `./gradlew`. The jar is `build/libs/EasyPlaceFix-0.6.7.jar`.
+On Linux and macOS use `./gradlew`. The jar is `build/libs/EasyPlaceFix-0.6.8.jar`.
 
 The `backport/1.21.11` branch holds the version for Minecraft 1.21.11.

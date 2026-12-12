@@ -1,6 +1,6 @@
 # EasyPlaceFix — руководство
 
-Версия мода: 0.6.7 · Minecraft 26.3 · Fabric · только клиент · дополнение к Litematica
+Версия мода: 0.6.8 · Minecraft 26.4 · Fabric · только клиент · дополнение к Litematica
 
 [English version](USER_GUIDE_EN.md)
 
@@ -43,18 +43,18 @@ EasyPlaceFix берёт Easy Place на себя:
 
 | Мод | Версия |
 |---|---|
-| Minecraft | 26.3 |
-| [Fabric Loader](https://fabricmc.net/use/installer/) | 0.19.3 или новее |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.161.0+26.3 |
-| [Litematica](https://modrinth.com/mod/litematica) | 0.29.1 (от 0.29.1 до 0.30) |
-| [MaLiLib](https://modrinth.com/mod/malilib) | 0.30.2 (от 0.30.2 до 0.31) |
+| Minecraft | 26.4 |
+| [Fabric Loader](https://fabricmc.net/use/installer/) | 0.20.1 или новее |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.169.3+26.4 |
+| [Litematica](https://modrinth.com/mod/litematica) | 0.30.0 (от 0.30.0 до 0.31, не включая 0.31) |
+| [MaLiLib](https://modrinth.com/mod/malilib) | 0.31.0 (от 0.31.0 до 0.32, не включая 0.32) |
 
 Нужна Java 25.
 
 ## Установка
 
 1. Установите Fabric Loader, Fabric API, MaLiLib и Litematica нужных версий.
-2. Положите в `mods` файл `EasyPlaceFix-0.6.7.jar` (как собрать — в разделе [Сборка](#сборка-из-исходников)).
+2. Положите в `mods` файл `EasyPlaceFix-0.6.8.jar` (как собрать — в разделе [Сборка](#сборка-из-исходников)).
 3. Запустите игру.
 
 ## Первые шаги
@@ -215,6 +215,6 @@ cd EasyPlaceFix
 .\gradlew.bat build
 ```
 
-На Linux и macOS используйте `./gradlew`. Готовый файл: `build/libs/EasyPlaceFix-0.6.7.jar`.
+На Linux и macOS используйте `./gradlew`. Готовый файл: `build/libs/EasyPlaceFix-0.6.8.jar`.
 
 Ветка `backport/1.21.11` — версия для Minecraft 1.21.11.

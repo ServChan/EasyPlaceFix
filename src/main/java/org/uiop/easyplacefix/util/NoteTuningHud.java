@@ -23,7 +23,7 @@ public final class NoteTuningHud {
     }
 
     public static void init() {
-        HudElementRegistry.attachElementAfter(VanillaHudElements.MISC_OVERLAYS, ID, (graphics, deltaTracker) -> render(graphics));
+        HudElementRegistry.attachElementAfter(VanillaHudElements.MISC_OVERLAYS, ID, NoteTuningHud::render);
     }
 
     private static void render(GuiGraphicsExtractor graphics) {

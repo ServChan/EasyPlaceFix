@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.8
+
+### Minecraft 26.4
+
+- Ported the item arguments for the loosen list, the container material highlights and the note block tuning HUD to the 26.4 client APIs.
+- Built with Java 25, Fabric Loader 0.20.1, Fabric API 0.169.3+26.4, Litematica 0.30.0 and MaLiLib 0.31.0.
+
 ## 0.6.7
 
 ### Minecraft 26.3
