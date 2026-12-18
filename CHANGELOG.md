@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.9-rc.1 · candidate for Minecraft 26.4
+
+- Refreshed the mod icon and illustrated README. The native Litematica settings tab is unchanged.
+- The game JAR filename now identifies its Minecraft version and loader.
+- No changes to placement, multiplayer behavior, dependencies or saved settings.
+
 ## 0.6.8
 
 ### Minecraft 26.4
