@@ -1,6 +1,6 @@
 # EasyPlaceFix — User Guide
 
-Mod version: 0.6.9-rc.1 · Minecraft 26.4 · Fabric · client-only · a Litematica add-on
+Mod version: 0.6.8 · Minecraft 26.4 · Fabric · client-only · a Litematica add-on
 
 [Русская версия](USER_GUIDE_RU.md)
 
@@ -12,7 +12,7 @@ EasyPlaceFix is a fork of [223225zzzkkk/easyplaceFix](https://github.com/223225z
 2. [What you need](#what-you-need)
 3. [Installation](#installation)
 4. [Getting started](#getting-started)
-5. [Placement pace](#placement-pace)
+5. [Placement speed and anti-cheat](#placement-speed-and-anti-cheat)
 6. [Complex blocks](#complex-blocks)
 7. [Breaking and excavation](#breaking-and-excavation)
 8. [Schematic entities](#schematic-entities)
@@ -27,19 +27,17 @@ EasyPlaceFix is a fork of [223225zzzkkk/easyplaceFix](https://github.com/223225z
 
 ## What the mod does
 
-[Litematica](https://modrinth.com/mod/litematica) has an **Easy Place** mode: hold the right mouse button and blocks go exactly where the schematic wants them. EasyPlaceFix helps when directional blocks such as stairs or trapdoors do not match the schematic.
+[Litematica](https://modrinth.com/mod/litematica) has an **Easy Place** mode: hold the right mouse button and blocks go exactly where the schematic wants them. On servers it often goes wrong: stairs and trapdoors face the wrong way, complex blocks fail, and packets go out so fast that the anti-cheat kicks you.
 
-EasyPlaceFix adds to Easy Place:
+EasyPlaceFix takes over Easy Place:
 
 - it places blocks with the right facing, half, shape and note;
-- it sets a placement pace in game ticks;
+- it paces placement in real game ticks so the anti-cheat does not kick you;
 - it tunes note blocks by itself;
 - optionally it protects correct blocks from accidental breaking, switches tools, replaces wrong blocks and places item frames, paintings and armor stands from the schematic;
 - it helps with the material list: Excel export and highlights in chests.
 
 If you want a complete Litematica replacement without MaLiLib, see [Litematica Plus LTS](https://github.com/ServChan/LitematicaPlus-LTS): every EasyPlaceFix feature is built into it.
-
-Only use Easy Place where the server rules allow it. DonutSMP support is not claimed; if Easy Place is prohibited, use schematics as a visual reference only.
 
 ## What you need
 
@@ -56,7 +54,7 @@ Java 25 is required.
 ## Installation
 
 1. Install Fabric Loader, Fabric API, MaLiLib and Litematica in those versions.
-2. Put `EasyPlaceFix-0.6.9-rc.1-mc26.4-fabric.jar` into `mods` (see [Building](#building-from-source)).
+2. Put `EasyPlaceFix-0.6.8.jar` into `mods` (see [Building](#building-from-source)).
 3. Start the game.
 
 ## Getting started
@@ -72,9 +70,20 @@ Now, as usual with Easy Place, aim at a ghost block of the schematic and press t
 
 If something does not get placed, turn on "Diagnostic status messages": the action bar then shows the reason ("Missing item: …", "Waiting for server sync…").
 
-## Placement pace
+## Placement speed and anti-cheat
 
-The placement preset controls the delay between actions. Balanced is the default; use a single-player world to check the pace. Delay settings do not grant permission on servers that restrict Easy Place.
+The server watches how often you send build actions. Too fast, and the "timer" anti-cheat kicks you. The "Placement speed preset" setting:
+
+| Preset | Pause between blocks | For |
+|---|---|---|
+| Balanced (default) | 2 ticks (about 10 blocks a second) | most servers |
+| Safe | 4 ticks (about 5 a second) | laggy or strict servers |
+| Fast | 1 tick (about 20 a second) | singleplayer and lenient servers |
+| Custom | "Custom placement delay" in ticks | manual tuning; 0 removes the limit and will almost certainly get you kicked |
+
+"Randomize placement timing" adds a random 0–1 tick between placements so the rhythm is not perfectly even. It slows building a little; turn it on if you are kicked even on Balanced.
+
+To place a directional block the mod briefly tells the server you look another way. "Revert client rotation" sends your real view back right after placing (one extra packet per block). When off, the server keeps the placement rotation until you move the mouse.
 
 ## Complex blocks
 
@@ -186,7 +195,7 @@ Hotkeys (unbound by default): loosen mode, ignore NBT, allow interactions, diagn
 
 **Nothing changed after installing.** The mod is off by default: turn on "Enable EasyPlaceFix" on the Easy Fix tab.
 
-**The server rejects actions or disconnects the client.** Stop placing blocks. Check its rules or reproduce the problem in a local world.
+**The server kicks me for placing too fast.** Pick the Safe preset and turn on "Randomize placement timing".
 
 **A block is placed facing the wrong way.** Turn on "Diagnostic status messages" and read the reason. `/easyplacefix copy-report` helps when you open an issue.
 
@@ -206,6 +215,6 @@ cd EasyPlaceFix
 .\gradlew.bat build
 ```
 
-On Linux and macOS use `./gradlew`. The jar is `build/libs/EasyPlaceFix-0.6.9-rc.1-mc26.4-fabric.jar`.
+On Linux and macOS use `./gradlew`. The jar is `build/libs/EasyPlaceFix-0.6.8.jar`.
 
 The `backport/1.21.11` branch holds the version for Minecraft 1.21.11.

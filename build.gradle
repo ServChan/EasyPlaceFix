@@ -90,10 +90,6 @@ loom {
     }
 }
 
-tasks.named("jar", Jar) {
-    archiveFileName = [archiveBaseName, modVersion, "mc" + targetMinecraftVersion, "fabric.jar"].join("-")
-}
-
 jar {
     from("LICENSE") {
         rename { "${it}_${archiveBaseName}"}
