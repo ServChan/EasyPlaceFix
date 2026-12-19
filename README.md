@@ -13,6 +13,22 @@ Client-side Fabric mod that makes Litematica Easy Place reliable in multiplayer 
 
 **Руководство / User guide:** [Русский](docs/USER_GUIDE_RU.md) · [English](docs/USER_GUIDE_EN.md)
 
+<!-- lts-field-kit-art:start -->
+
+## Как это работает
+
+Иллюстрации принципа работы, не скриншоты игры.
+
+![Ступень из каменных кирпичей в двух направлениях при одной камере.](docs/media/lts-field-kit/01.png)
+
+*В режиме Easy Place ступени сразу поворачиваются так же, как в схеме.*
+
+![Нотный блок и ряд шагов с растущей высотой звука.](docs/media/lts-field-kit/02.png)
+
+*EasyPlaceFix считывает ноту из схемы и сам нажимает на блок нужное число раз.*
+
+<!-- lts-field-kit-art:end -->
+
 ## Русский
 
 ### Что это
